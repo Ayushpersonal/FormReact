@@ -1,0 +1,6 @@
+THis is test file 
+thsi is the demo file for open, read and close operation of file system in nodejs
+and 
+we can read the file in sync and async mode 
+we can write the file in sync and async mode
+we can close the file in sync and async mode
